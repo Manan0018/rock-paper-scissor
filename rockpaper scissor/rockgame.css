@@ -1,0 +1,50 @@
+*{  
+    text-align: center;
+    text-transform: uppercase;
+} 
+h1{
+    font-size: 40px;
+    padding: 0.5em;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.choice{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 2px;
+    border-radius: 50%;
+    background-size: contain;
+    padding: 2em;
+}
+#rock{
+    background-image: url("rock.webp");
+}
+#paper{
+    background-image: url("paper.jpg");
+}
+#scissor{
+    background-image: url("scissor.webp");
+}
+.choice:hover{
+    opacity: 0.5;
+}
+.scoreboard{
+    display: flex;
+    justify-content: center;
+
+}
+.score{
+    font-size: 40px;
+    padding: 0.5em;
+}
+.msgcontainer{
+    font-size: 40px;
+    padding: 0.5em;
+ 
+}
+
